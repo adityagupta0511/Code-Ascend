@@ -210,7 +210,7 @@ const problems = [
     difficulty: "Easy",
     number: 6,
     title: "Missing Number in Array",
-    url: "https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1",
+    url: "https://leetcode.com/problems/missing-number/description/",
   },
   {
     id: 28,
@@ -2638,8 +2638,7 @@ const problems = [
     topic: "Stack & Queue",
     difficulty: "Medium",
     number: 35,
-    title:
-      "Design a Stack Supporting Get Minimum in O(1) Time and O(1) Extra Space",
+    title: "Get Min from Stack",
     url: "https://www.geeksforgeeks.org/problems/get-minimum-element-from-stack/1",
   },
   {
@@ -2721,6 +2720,14 @@ const problems = [
     number: 45,
     title: "LFU Cache",
     url: "https://leetcode.com/problems/lfu-cache/",
+  },
+  {
+    id: 340,
+    topic: "Stack & Queue",
+    difficulty: "Hard",
+    number: 46,
+    title: "Implement K Stacks in an Array",
+    url: "https://www.geeksforgeeks.org/problems/implement-k-stacks-in-an-array/1",
   },
 
   // ==================== BIT MANIPULATION ====================
