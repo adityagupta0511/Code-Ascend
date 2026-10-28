@@ -2599,7 +2599,7 @@ const problems = [
     difficulty: "Medium",
     number: 30,
     title: "Next Smaller Element",
-    url: "https://www.geeksforgeeks.org/problems/next-smaller-element/0",
+    url: "https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1",
   },
   {
     id: 325,
